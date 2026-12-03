@@ -1,0 +1,27 @@
+date,visitor_id,session_id,source,landing_page,page_path,page_title,time_on_page_seconds,device_category,country,city,is_bounce,converted,funnel_stage
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/,Home Page,45,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/products,Products Catalog,62,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/products/analytics-pro,Analytics Pro Details,110,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/cart,Shopping Cart,40,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/checkout,Checkout,78,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-001,csv-sess-001,Organic Search,/,/purchase/confirmation,Order Confirmation,35,Desktop,United States,Seattle,0,1,Purchase
+2026-12-03,csv-vis-002,csv-sess-002,Paid Advertising,/products,/products,Products Catalog,55,Mobile,United Kingdom,Manchester,0,0,Add to Cart
+2026-12-03,csv-vis-002,csv-sess-002,Paid Advertising,/products,/products/analytics-pro,Analytics Pro Details,95,Mobile,United Kingdom,Manchester,0,0,Add to Cart
+2026-12-03,csv-vis-002,csv-sess-002,Paid Advertising,/products,/cart,Shopping Cart,30,Mobile,United Kingdom,Manchester,0,0,Add to Cart
+2026-12-03,csv-vis-003,csv-sess-003,Social Media,/blog/web-analytics-guide,/blog/web-analytics-guide,Web Analytics Guide,14,Mobile,India,Mumbai,1,0,
+2026-12-03,csv-vis-004,csv-sess-004,Direct Traffic,/,/,Home Page,38,Desktop,Germany,Munich,0,0,Checkout
+2026-12-03,csv-vis-004,csv-sess-004,Direct Traffic,/,/products,Products Catalog,50,Desktop,Germany,Munich,0,0,Checkout
+2026-12-03,csv-vis-004,csv-sess-004,Direct Traffic,/,/products/heatmap-suite,Heatmap Suite Details,84,Desktop,Germany,Munich,0,0,Checkout
+2026-12-03,csv-vis-004,csv-sess-004,Direct Traffic,/,/cart,Shopping Cart,33,Desktop,Germany,Munich,0,0,Checkout
+2026-12-03,csv-vis-004,csv-sess-004,Direct Traffic,/,/checkout,Checkout,62,Desktop,Germany,Munich,0,0,Checkout
+2026-12-02,csv-vis-005,csv-sess-005,Referral,/pricing,/pricing,Pricing & Plans,72,Desktop,Canada,Vancouver,0,0,Products Page
+2026-12-02,csv-vis-005,csv-sess-005,Referral,/pricing,/products,Products Catalog,48,Desktop,Canada,Vancouver,0,0,Products Page
+2026-12-02,csv-vis-006,csv-sess-006,Organic Search,/docs/quickstart,/docs/quickstart,Developer Quickstart,165,Desktop,Australia,Melbourne,0,0,
+2026-12-02,csv-vis-006,csv-sess-006,Organic Search,/docs/quickstart,/features,Platform Features,70,Desktop,Australia,Melbourne,0,0,
+2026-12-02,csv-vis-007,csv-sess-007,Paid Advertising,/,/,Home Page,11,Mobile,United States,Austin,1,0,
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/,Home Page,42,Tablet,France,Lyon,0,1,Purchase
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/products,Products Catalog,64,Tablet,France,Lyon,0,1,Purchase
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/products/analytics-pro,Analytics Pro Details,102,Tablet,France,Lyon,0,1,Purchase
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/cart,Shopping Cart,28,Tablet,France,Lyon,0,1,Purchase
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/checkout,Checkout,85,Tablet,France,Lyon,0,1,Purchase
+2026-12-01,csv-vis-008,csv-sess-008,Direct Traffic,/,/purchase/confirmation,Order Confirmation,40,Tablet,France,Lyon,0,1,Purchase

@@ -1,0 +1,25 @@
+[project]
+name = "web-traffic-analytics-backend"
+version = "1.0.0"
+description = "Flask REST API and SQLite analytics engine for PulseMetric Web Traffic Analytics"
+requires-python = ">=3.10"
+dependencies = [
+    "Flask==3.1.0",
+    "flask-cors==5.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyrefly>=1.5.2",
+    "types-Flask-Cors",
+]
+
+[tool.pyrefly]
+project-includes = ["."]
+project-excludes = [
+    ".venv/**",
+    "**/__pycache__/**",
+]
+search-path = ["."]
+python-interpreter-path = ".venv/Scripts/python.exe"
+python-version = "3.12"
